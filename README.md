@@ -199,7 +199,7 @@ A selection of projects and technical work that reflect my interests in AI, data
 
 - 🎯 **Digion 2026 - 3rd Place, National Data Analyst Competition**, mentored a student team to achieve national recognition.
 - 🥇 **DBS Coding Camp 2025 - Distinction**, achieved an average score of 94.1.
-- 🥉 **ICONIC IT 2025 - 3rd Place**, Data Science Competition.
+- 🥉 **ICONIC IT 2025 - 3rd Place**, Data Science Competition at Siliwangi University.
 - 🏅 **Finalist - National Scientific Paper Competition 2025**, mentored students to reach the final round.
 - 🧠 **JudiGuard - NLP Capstone Project**, developed an NLP-based model achieving 98.1% accuracy in the reported project evaluation.
 - 👨‍💻 **External Academy Code Reviewer**, Dicoding Indonesia.
